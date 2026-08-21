@@ -1,0 +1,26 @@
+# Core RAG framework
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# Vector database (free, local, no server needed)
+chromadb>=0.5.0
+
+# Free local embeddings (no API key needed)
+sentence-transformers>=3.0.0
+
+# Document loaders
+pypdf>=4.2.0
+docx2txt>=0.8
+unstructured>=0.14.0
+
+# LLM providers (pick whichever you have an API key for)
+langchain-groq>=0.1.5        # Groq -> free & very fast (recommended to start)
+langchain-google-genai>=1.0.6  # Gemini -> free tier available
+langchain-openai>=0.1.7       # OpenAI -> paid
+
+# UI
+streamlit>=1.35.0
+
+# utils
+python-dotenv>=1.0.1
